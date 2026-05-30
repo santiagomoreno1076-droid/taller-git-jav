@@ -13,9 +13,14 @@ public class Sistema {
         } else {
             System.out.println(number + " es impar.");
         }
+ 
 
         scanner.close();
 
        
+    }
+
+    public static boolean validarUsuario(String usuario, String contrasena) {
+        return "admin".equals(usuario) && "1234".equals(contrasena);
     }
 }
