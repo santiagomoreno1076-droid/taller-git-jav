@@ -17,10 +17,10 @@ public class Sistema {
 
         scanner.close();
 
-       
+    
     }
 
-    public static boolean validarUsuario(String usuario, String contrasena) {
+    public static boolean login(String usuario, String contrasena) {
         return "admin".equals(usuario) && "1234".equals(contrasena);
     }
 }
